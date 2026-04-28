@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="header">
+    <text class="title">正在申请：{{serviceType}}</text>
+  </view>
+
+  <form bindsubmit="submitOrder">
+    <view class="form-group">
+      <text>联系电话：</text>
+      <input name="phone" type="number" placeholder="输入手机号" />
+    </view>
+    
+    <view class="form-group">
+      <text>预约备注：</text>
+      <textarea name="remark" placeholder="请输入具体需求..." />
+    </view>
+
+    <button form-type="submit" type="primary" class="submit-btn">提交预约</button>
+  </form>
+</view>

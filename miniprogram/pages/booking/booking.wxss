@@ -1,0 +1,115 @@
+/* pages/booking/booking.wxss */
+.container {
+  padding: 60rpx 40rpx;
+  background-color: #ffffff; /* 纯白底，营造极简感 */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 顶部标题区 - 极简左对齐 */
+.header {
+  margin-bottom: 80rpx;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #1d1d1f;
+  letter-spacing: -1rpx;
+  display: block;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #86868b;
+  margin-top: 16rpx;
+  display: block;
+  line-height: 1.5;
+}
+
+/* 表单区域 - 去掉厚重的卡片，改用极细线条 */
+.form-body {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 60rpx;
+}
+
+.label-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+
+.label-dot {
+  width: 8rpx;
+  height: 8rpx;
+  background-color: #2e7d32;
+  border-radius: 50%;
+  margin-right: 16rpx;
+}
+
+.label-text {
+  font-size: 24rpx;
+  text-transform: uppercase; /* 小写变大写增强专业感 */
+  letter-spacing: 2rpx;
+  color: #1d1d1f;
+  font-weight: 700;
+}
+
+/* 输入框：底部单线条风格，更有设计感 */
+.input-field {
+  width: 100%;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #d2d2d7;
+  font-size: 32rpx;
+  color: #1d1d1f;
+  transition: border-color 0.3s ease;
+}
+
+.input-placeholder {
+  color: #d2d2d7;
+  font-size: 30rpx;
+}
+
+/* 获得焦点时的颜色变化（需要 js 配合，此处先做基础） */
+.input-active {
+  border-bottom-color: #2e7d32;
+}
+
+.textarea-field {
+  height: 160rpx;
+  line-height: 1.6;
+}
+
+/* 底部按钮：全宽、直角微圆、深邃色泽 */
+.footer {
+  margin-top: 40rpx;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.submit-btn {
+  background: #1d1d1f !important; /* 改用深空黑，比绿色更显高级 */
+  color: #ffffff !important;
+  border-radius: 12rpx;
+  height: 110rpx;
+  line-height: 110rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+  letter-spacing: 2rpx;
+  width: 100% !important;
+}
+
+.btn-hover {
+  background-color: #424245 !important;
+}
+
+.policy-text {
+  font-size: 22rpx;
+  color: #86868b;
+  text-align: center;
+  margin-top: 30rpx;
+  display: block;
+}

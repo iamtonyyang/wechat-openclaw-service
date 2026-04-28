@@ -1,0 +1,62 @@
+/** app.wxss **/
+
+/* 全局页面配置 */
+page {
+  /* 使用微信官方推荐的系统字体，适配 iOS 和 Android */
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica,
+    Segoe UI, Arial, Roboto, 'PingFang SC', 'miui', 'Hiragino Sans GB', 'Microsoft Yahei',
+    sans-serif;
+  background-color: #f7f8fa; /* 浅灰色背景，提升质感 */
+  font-size: 28rpx;
+  color: #333333;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+/* 全局容器，解决不同机型边距不一致问题 */
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 通用列表/卡片阴影，增加 UI 层级感 */
+.card-shadow {
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+}
+
+/* 按钮点击态缩放动画 */
+.button-hover {
+  opacity: 0.8;
+  transform: scale(0.98);
+  transition: all 0.1s ease;
+}
+
+/* 功能标签样式 */
+.tag {
+  padding: 4rpx 12rpx;
+  font-size: 20rpx;
+  border-radius: 4rpx;
+  margin-right: 10rpx;
+}
+
+/* 绿色系主题色定义（与你之前的 UI 匹配） */
+.text-primary { color: #07c160; }
+.bg-primary { background-color: #07c160; }
+
+/* 针对输入框和按钮的统一圆角和边距 */
+input, textarea {
+  box-sizing: border-box;
+}
+
+button {
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+button::after {
+  border: none;
+}

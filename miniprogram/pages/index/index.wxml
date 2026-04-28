@@ -1,0 +1,44 @@
+<view class="main-container">
+
+  <view class="user-card">
+    <view class="card-header">
+      <view class="user-info">
+        <image class="avatar" src="/images/avatar-default.png"></image> <text class="nickname">Full Stack 开发者</text>
+      </view>
+    
+    </view>
+    <view class="balance-section">
+      <text class="balance-label">账户余额</text>
+      <view class="balance-value-row">
+        <text class="currency">¥</text>
+        <text class="balance-amount">{{balance}}</text>
+      </view>
+    </view>
+    <view class="action-section">
+      <button class="charge-btn" bindtap="recharge" data-amount="50">充值50</button>
+      <button class="charge-btn" bindtap="recharge" data-amount="100">充值100</button>
+    </view>
+  </view>
+
+  <view class="grid-section">
+    <text class="section-title">核心服务</text>
+    <view class="grid-container">
+      <view class="grid-item" bindtap="navToBooking" data-type="预约安装">
+        <view class="item-icon bg-blue">
+          <icon type="success" size="30" color="#fff"/>
+        </view>
+        <text class="item-title">预约安装</text>
+        <text class="item-desc">家电/家具上门</text>
+      </view>
+      
+      <view class="grid-item" bindtap="navToBooking" data-type="龙虾陪跑">
+        <view class="item-icon bg-orange">
+          <icon type="info" size="30" color="#fff"/>
+        </view>
+        <text class="item-title">龙虾陪跑</text>
+        <text class="item-desc">技能陪练/咨询</text>
+      </view>
+    </view>
+  </view>
+  
+</view>
